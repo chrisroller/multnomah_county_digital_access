@@ -1,2 +1,2 @@
 # multnomah_county_digital_access
-Gap analysis for census tracts in the Tri-county area in portland needing digital access supports.
+Service array gap analysis for census tracts in the Tri-county for areas in Portland that need digital access supports.
